@@ -5,7 +5,7 @@ A Streamlit web application for discovering similar Hindi and English movies fro
 Instead of basic keyword matching, it uses dense semantic embeddings (`all-MiniLM-L6-v2` + Cosine Similarity) across plot summaries, taglines, genres, and keywords to find contextually relevant recommendations.
 
 
-
+🚀 **Live Demo:** [Semantic Movie Finder](https://movie-recommender-system-pjycxpyrzfvtork8cpytr.streamlit.app)
 ---
 
 ## 🚀 Features
