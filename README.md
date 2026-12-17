@@ -6,14 +6,31 @@ Instead of basic keyword matching, it uses dense semantic embeddings (`all-MiniL
 
 
 🚀 **Live Demo:** [Semantic Movie Finder](https://movie-recommender-system-pjycxpyrzfvtork8cpytr.streamlit.app)
+
 ---
 
 ## 🚀 Features
 
 - Browse and select from 6,825 Hindi and English movies in the catalog
+- **Search by Mood:** Describe a vibe, theme, or story idea in plain English to get matching movie recommendations
 - Filter recommendations by language (`All`, `Hindi`, `English`), minimum rating, and number of picks (`3` to `10`)
+- **Feedback & Watchlist:** Like or dislike recommendations, save movies to a watchlist, and automatically hide disliked titles from future results in the session
+- **Session Insights:** Track counts for liked, disliked, and watchlisted movies, view the average rating of your picks, and see a bar chart of top genres
 - Displays movie posters, release year, genres, rating, overview, and similarity match score
 - Instant local recommendations using precomputed semantic embeddings (no external API keys required)
+
+---
+
+## 💡 Example Prompts for "Search by Mood"
+
+Not sure what to type? Try pasting any of these into the **Search by Mood** tab:
+
+- `dark sci-fi thriller with a mind-bending plot twist`
+- `feel-good road trip comedy about friendship`
+- `emotional family drama with strong performances`
+- `high-stakes heist movie with a clever plan`
+- `slow-burn mystery set in a small town`
+- `lighthearted romantic comedy with a happy ending`
 
 ---
 
@@ -55,9 +72,16 @@ streamlit run streamlit_app.py
 
 ---
 
-## 📸 Screenshot
+## 📸 Screenshots
 
-![Movie Recommender Screenshot](screenshot.png)
+### Search by Movie
+![Search by Movie](screenshots/search_movie.png)
+
+### Search by Mood
+![Search by Mood](screenshots/search_mood.png)
+
+### Session Insights
+![Session Insights](screenshots/insights.png)
 
 ---
 
